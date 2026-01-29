@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@source "../../../content/**/*";
+
+/* ================================
+   THEME COLORS (Taskio)
+================================ */
+@theme static {
+  --font-sans: "Poppins", sans-serif;
+
+  /* Success (keep your green – good choice) */
+  --color-green-50: #effdf5;
+  --color-green-100: #d9fbe8;
+  --color-green-200: #b3f5d1;
+  --color-green-300: #75edae;
+  --color-green-400: #22c55e;
+  --color-green-500: #16a34a;
+  --color-green-600: #15803d;
+  --color-green-700: #166534;
+  --color-green-800: #14532d;
+  --color-green-900: #052e16;
+
+  /* Taskio Brand */
+  --color-primary: #4f46e5; /* Indigo */
+  --color-primary-hover: #4338ca;
+  --color-secondary: #38bdf8; /* Sky Blue (accent only) */
+
+  /* Neutrals */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+}
+.dark {
+  --color-bg: #020617;
+  --color-surface: #0f172a;
+  --color-text: #e5e7eb;
+  --color-muted: #94a3b8;
+
+  --ui-bg: var(--color-bg);
+  --ui-bg-muted: #020617;
+  --ui-bg-elevated: var(--color-surface);
+  --ui-bg-accented: #1e293b;
+
+  --ui-color-primary: #6366f1;
+}
+:root {
+  --ui-color-primary: var(--color-primary);
+  --ui-color-secondary: var(--color-secondary);
+
+  --ui-text: var(--color-text);
+  --ui-text-muted: var(--color-muted);
+}
+.bg-primary {
+  background: linear-gradient(
+    135deg,
+    #4f46e5 0%,
+    #6366f1 50%,
+    #38bdf8 100%
+  ) !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+body {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  color: var(--color-text);
+  background: var(--color-bg);
+  overflow-x: hidden;
+}
+
+.inter-light {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+.container {
+  @apply 2xl:px-0 px-5;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.auth-input {
+  @apply w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out both;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.section-title {
+  @apply text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2;
+}

@@ -1,0 +1,46 @@
+{
+  "name": "taskio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.74",
+    "@iconify-json/simple-icons": "^1.2.59",
+    "@nuxt/hints": "1.0.0-alpha.2",
+    "@nuxt/image": "2.0.0",
+    "@nuxt/ui": "^4.2.1",
+    "@nuxtjs/i18n": "10.2.1",
+    "@pinia/nuxt": "0.11.3",
+    "@studio-freight/lenis": "^1.0.42",
+    "@vuelidate/core": "^2.0.3",
+    "aos": "^2.3.4",
+    "crypto-js": "^4.2.0",
+    "gsap": "^3.13.0",
+    "js-cookie": "^3.0.5",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.6.0",
+    "nuxt": "^4.2.1",
+    "nuxt-google-auth": "^0.1.1",
+    "nuxt-telegram-auth": "1.2.6",
+    "pinia": "^3.0.4",
+    "sweetalert2": "^11.26.10",
+    "vue3-google-map": "^0.26.0",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "firebase": "^12.7.0",
+    "@nuxt/eslint": "^1.10.0",
+    "@types/node": "^25.0.1",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.5"
+  },
+  "packageManager": "pnpm@10.23.0"
+}

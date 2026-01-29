@@ -1,0 +1,13 @@
+{
+  "lang":{
+    "en":"English",
+    "km":"Khmer",
+    "zh":"Chinese"
+  },
+  "home": "Home",
+  "about_us": "About Us",
+  "pricing": "Pricing",
+  "contact": "Contact",
+  "login":"Login",
+  "get_started":"Get Started"
+}
